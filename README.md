@@ -241,3 +241,4 @@ For commercial licensing, enterprise terms or questions about whether your use i
 Source, issues and releases: https://github.com/mo-dia-elhak/tripwire-tokens
 
 Security reports: see [SECURITY.md](SECURITY.md).
+
