@@ -1,0 +1,61 @@
+{
+  "name": "tripwire-tokens",
+  "version": "1.0.0",
+  "description": "Deterministic, verifiable honey-tokens and canary files with a tripwire listener, middleware and repo audit. No AI required.",
+  "license": "BUSL-1.1",
+  "author": "Mohammed Dia Elhak <dia.elhak@engineer.com>",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "bin": {
+    "tripwire": "./dist/src/cli.js"
+  },
+  "files": [
+    "dist/src",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "honeytoken",
+    "canary",
+    "tripwire",
+    "secrets",
+    "security",
+    "deception",
+    "intrusion-detection"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mo-dia-elhak/tripwire-tokens.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mo-dia-elhak/tripwire-tokens/issues"
+  },
+  "homepage": "https://github.com/mo-dia-elhak/tripwire-tokens#readme",
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "prebuild": "npm run clean",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "npm run build && node scripts/run-tests.mjs",
+    "example": "npm run build && node examples/quickstart.mjs",
+    "prepublishOnly": "npm run lint && npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/node": "^20.17.0",
+    "eslint": "^9.17.0",
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.18.0"
+  }
+}

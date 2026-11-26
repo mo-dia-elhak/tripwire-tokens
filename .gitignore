@@ -1,0 +1,19 @@
+# dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# tripwire local secrets and state (registry holds the signing key)
+.tripwire/
+.tripwire-*/
+*.alerts.jsonl
+tripwire.config.local.json
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# logs and OS noise
+*.log
+.DS_Store

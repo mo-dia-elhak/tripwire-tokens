@@ -1,0 +1,9 @@
+{
+  "dir": ".tripwire",
+  "baseUrl": "https://tripwire.example.com",
+  "host": "127.0.0.1",
+  "port": 8787,
+  "alertFile": "tripwire.alerts.jsonl",
+  "webhookUrl": "https://hooks.example.com/tripwire",
+  "trustProxy": false
+}
